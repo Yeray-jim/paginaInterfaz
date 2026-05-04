@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Mundo de los Libros - Biblioteca Online</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            /* Un tono gris muy claro para resaltar las cartas */
+        }
+
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+            /* Mantiene la proporción de la imagen */
+        }
+
+        .navbar {
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container py-4">
+        <div class="row mb-4">
+            <div class="col-12">
+                <img src="/img/baner.png" class="img-fluid rounded w-100" alt="Banner Biblioteca">
+            </div>
+        </div>
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4 shadow">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">Biblioteca</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Categorías</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Novedades</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="row">
+            <div class="col-lg-3 mb-4">
+                <div class="list-group shadow-sm">
+                    <a href="#" class="list-group-item list-group-item-action active bg-secondary border-secondary">
+                        <h5 class="mb-1">Géneros Destacados</h5>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">Novela Clásica</a>
+                    <a href="#" class="list-group-item list-group-item-action">Ciencia Ficción</a>
+                    <a href="#" class="list-group-item list-group-item-action">Fantasía</a>
+                </div>
+            </div>
+            <div class="col-lg-9">
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=400"
+                                class="card-img-top" alt="Don Quijote">
+                            <div class="card-body">
+                                <h5 class="card-title">Don Quijote de la Mancha</h5>
+                                <p class="card-text">Las aventuras del ingenioso hidalgo y su fiel escudero Sancho Panza
+                                    en la España del siglo XVII.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <a href="#" class="btn btn-outline-dark w-100">Leer más</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=400"
+                                class="card-img-top" alt="Moby Dick">
+                            <div class="card-body">
+                                <h5 class="card-title">Moby Dick</h5>
+                                <p class="card-text">La obsesiva búsqueda del capitán Ahab por derrotar a la gran
+                                    ballena blanca en alta mar.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <a href="#" class="btn btn-outline-dark w-100">Leer más</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1621351183012-e2f9972dd9bf?q=80&w=400"
+                                class="card-img-top" alt="El Principito">
+                            <div class="card-body">
+                                <h5 class="card-title">El Principito</h5>
+                                <p class="card-text">Una fábula poética sobre la amistad, el amor y la esencia de la
+                                    naturaleza humana.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <a href="#" class="btn btn-outline-dark w-100">Leer más</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div> 
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                    
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=400"
+                                class="card-img-top" alt="Don Quijote">
+                            <div class="card-body">
+                                <h5 class="card-title">48 leyes del poder</h5>
+                                <p class="card-text">48 relatos historicos que indican como alcanzar el poder dentro de una sociedad.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <a href="#" class="btn btn-outline-dark w-100">Leer más</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?q=80&w=400"
+                                class="card-img-top" alt="Moby Dick">
+                            <div class="card-body">
+                                <h5 class="card-title">Libro de auto ayuda</h5>
+                                <p class="card-text">consejos para superar el los complejos que afectan a la sociedad en la vida diaria</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <a href="#" class="btn btn-outline-dark w-100">Leer más</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://images.unsplash.com/photo-1621351183012-e2f9972dd9bf?q=80&w=400"
+                                class="card-img-top" alt="El Principito">
+                            <div class="card-body">
+                                <h5 class="card-title"></h5>
+                                <p class="card-text">Una fábula poética sobre la amistad, el amor y la esencia de la
+                                    naturaleza humana.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <a href="#" class="btn btn-outline-dark w-100">Leer más</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div> 
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
